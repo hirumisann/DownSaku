@@ -15,7 +15,6 @@
 <img src="https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"/>
 <img src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"/>
 <img src="https://img.shields.io/badge/Iklan-0-FF4D6D?style=for-the-badge" alt="Tanpa iklan"/>
-
 <img src="https://img.shields.io/github/stars/HirumiSann/DownSaku?style=flat-square&logo=github&color=F5C542" alt="Stars"/>
 <img src="https://img.shields.io/github/forks/HirumiSann/DownSaku?style=flat-square&logo=github&color=7C4DFF" alt="Forks"/>
 <img src="https://img.shields.io/github/issues/HirumiSann/DownSaku?style=flat-square&color=FF6B6B" alt="Issues"/>
