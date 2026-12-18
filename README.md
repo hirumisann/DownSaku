@@ -202,7 +202,7 @@ Pilih lewat pop-up di menu **Setelan**.
 
 | | | | |
 |:---:|:---:|:---:|:---:|
-| ⚙️ **Sistem**<br/><sub>Dynamic Color Android 12+</sub> | ☀️ **Terang** | 🌙 **Gelap**<br/><sub>teks putih kontras tinggi</sub> | 🟨 **Neubrutalism** |
+| ⚙️ **Sistem**<br/><sub>Dynamic Color Android 12+</sub> | ☀️ **Terang** | 🌙 **Gelap** | 🟨 **Neubrutalism** |
 | 🫧 **Neumorphism** | 🧸 **Claymorphism** | ◼️ **Swiss Minimal** | 🟣 **Cyberpunk Neon** |
 | 🪟 **Windows 95** | 🕹️ **1-Bit Retro** | 🌴 **Vaporwave Aesthetic** | ✂️ **Papercut Art** |
 
