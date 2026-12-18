@@ -129,9 +129,9 @@ Dari Dynamic Color sampai Cyberpunk Neon dan Windows 95. Skala font dikunci dan 
 
 <div align="center">
 
-| Beranda | Quick Save | Unduhan | Pemutar | Setelan |
+| Beranda | Quick Save | Platfroms | Pemutar | Setelan |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="docs/screenshots/home.png" width="160" alt="Beranda"/> | <img src="docs/screenshots/quicksave.png" width="160" alt="Quick Save"/> | <img src="docs/screenshots/downloads.png" width="160" alt="Unduhan"/> | <img src="docs/screenshots/player.png" width="160" alt="Pemutar"/> | <img src="docs/screenshots/settings.png" width="160" alt="Setelan"/> |
+| <img src="docs/screenshots/home.png" width="160" alt="Beranda"/> | <img src="docs/screenshots/quicksave.png" width="160" alt="Quick Save"/> | <img src="docs/screenshots/platfroms.png" width="160" alt="Platfroms"/> | <img src="docs/screenshots/player.png" width="160" alt="Pemutar"/> | <img src="docs/screenshots/settings.png" width="160" alt="Setelan"/> |
 
 </div>
 
